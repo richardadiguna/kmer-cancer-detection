@@ -1,0 +1,11 @@
+# Generated artifacts
+artifacts/
+
+# Log and error files
+*.log
+*.err
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
